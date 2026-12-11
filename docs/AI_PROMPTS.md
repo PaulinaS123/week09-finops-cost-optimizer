@@ -784,3 +784,43 @@ The initial architecture/modeling pass produced the following planning result:
 - Confirmed there are no select elements in the current application and no duplicate generated IDs in the mapped control definitions.
 - Controlled values, `onChange` handlers, calculator sanitization, and visual styling were preserved.
 - Recorded DEF-007 in `docs/QA_TESTS.md`; browser confirmation remains pending manual verification.
+
+## Final documentation prompt
+
+> Finalize the documentation for the completed Week 09 FinOps Cost Optimizer assignment.
+>
+> Production URL:
+> https://week09-finops-cost-optimizer.vercel.app/
+>
+> GitHub repository:
+> https://github.com/PaulinaS123/week09-finops-cost-optimizer
+>
+> Final confirmed local regression results:
+>
+> - 22 automated tests passed.
+> - 0 failed tests.
+> - Test execution duration: 114 ms.
+> - ESLint: zero errors and warnings.
+> - Vite production build: successful in 104 ms.
+> Update README.md to include the live deployment and repository links. Remove any pending-deployment placeholders.
+>
+> Update docs/QA_TESTS.md with the confirmed local regression results and production deployment URL.
+>
+> Record production smoke testing separately. Do not mark manual tests as passed unless actual results have been provided.
+>
+> Update docs/AI_PROMPTS.md with this exact prompt and a summary of the documentation changes.
+>
+> Preserve all historical AI pricing corrections, defect reports, financial assumptions, and limitations.
+>
+> Do not change the application code, pricing model, or existing automated tests.
+>
+> @/Users/student/victoria-salomon/week09-finops-cost-optimizer/docs/QA_TESTS.md
+
+## Final documentation update summary
+
+- Added the live Vercel deployment link and GitHub repository link to `README.md`, removing the pending-deployment placeholder.
+- Recorded the confirmed local results: 22 tests passed, 0 failed in 114 ms; ESLint zero errors/warnings; Vite build successful in 104 ms.
+- Added the production deployment URL to `docs/QA_TESTS.md` and created a separate production smoke-testing section.
+- Kept production smoke testing and manual browser/accessibility testing pending because no observed smoke-test results were supplied.
+- Preserved all historical pricing corrections, financial assumptions, limitations, and DEF-001 through DEF-008 records.
+- No application code, pricing model, or automated test files were changed.

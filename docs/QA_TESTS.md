@@ -87,4 +87,8 @@ Validation attempted for this audit: `npm test`, `npm run lint`, and `npm run bu
 - Final revised financial model: validated.
 - DEF-006: lint confirmation passed.
 - DEF-007: browser confirmation pending.
-- Production smoke testing: pending deployment.
+- Production deployment URL: https://week09-finops-cost-optimizer.vercel.app/
+
+## Production smoke testing
+
+Production smoke testing is tracked separately from local regression testing. Status: **pending actual smoke-test results**. The deployment URL is available, but no production checks are marked passed without observed results. Manual browser and accessibility confirmation also remain pending.

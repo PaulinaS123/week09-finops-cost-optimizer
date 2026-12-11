@@ -2,7 +2,9 @@
 
 CloudLedger is an AD371 Week 09 React + Vite dashboard that models AWS workload costs and compares a resilient baseline architecture with six FinOps optimization strategies. It is an educational estimator, not an AWS invoice or a verified AWS Pricing Calculator quote.
 
-Live demo: **pending deployment**.
+Live demo: [week09-finops-cost-optimizer.vercel.app](https://week09-finops-cost-optimizer.vercel.app/)
+
+Repository: [github.com/PaulinaS123/week09-finops-cost-optimizer](https://github.com/PaulinaS123/week09-finops-cost-optimizer)
 
 ## Problem statement
 
@@ -81,7 +83,7 @@ npm run lint
 npm run build
 ```
 
-The calculation suite contains 22 regression tests covering precision, each optimization, combined scenarios, allowances, lifecycle charges, Multi-AZ preservation, input sanitization, zero denominators, negative savings, reconciliation, and finite outputs. QA history and defects DEF-001 through DEF-008 are recorded in [docs/QA_TESTS.md](docs/QA_TESTS.md). Manual browser and accessibility confirmation remain pending unless separately verified.
+The calculation suite contains 22 regression tests covering precision, each optimization, combined scenarios, allowances, lifecycle charges, Multi-AZ preservation, input sanitization, zero denominators, negative savings, reconciliation, and finite outputs. QA history and defects DEF-001 through DEF-008 are recorded in [docs/QA_TESTS.md](docs/QA_TESTS.md). Final local confirmation: 22 passed, 0 failed in 114 ms; ESLint reported zero errors and warnings; the Vite production build succeeded in 104 ms. Production smoke testing remains pending.
 
 ## AI-assisted development
 
@@ -101,4 +103,4 @@ Supporting documentation:
 - ALB LCU consumption, cross-AZ volume, cacheability, viewer-request mapping, lifecycle transitions, and Standard-IA request-class distribution are workload assumptions or estimates.
 - Decimal TB/GB units simplify provider billing units for the assignment.
 - Combined incremental savings follow the calculator’s fixed optimization order and do not necessarily represent every selected subset’s marginal savings.
-- Production deployment, live demo hosting, and manual browser/accessibility confirmation are pending.
+- The deployed URL is available, but production smoke testing and manual browser/accessibility confirmation remain pending until actual results are recorded.
